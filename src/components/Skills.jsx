@@ -9,7 +9,7 @@ const Skills = () => {
     { name: 'Python', level: 75, icon: <Code className="w-6 h-6" /> },
     { name: 'MongoDB', level: 75, icon: <Database className="w-6 h-6" /> },
     { name: 'MySQL', level: 75, icon: <Database className="w-6 h-6" /> },
-    { name: 'React Native', level: 60, icon: <Smartphone className="w-6 h-6" /> }
+    // { name: 'React Native', level: 60, icon: <Smartphone className="w-6 h-6" /> }
   ];
   return (
           <section id="skills" className="py-20 bg-black">
