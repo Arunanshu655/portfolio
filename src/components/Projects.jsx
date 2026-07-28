@@ -1,59 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { Github, ExternalLink, ChevronLeft, ChevronRight } from 'lucide-react';
-import healthLogo from './utils/health.png'
-import foodLogo from './utils/food.png'
-import disLogo from './utils/dis.png'
-import chatLogo from './utils/chat.png'
-import ticketLogo from './utils/ticket.png'
+import { projects } from './utils/ProjUtils';
 
 
 const Projects = () => {
      const [currentIndex, setCurrentIndex] = useState(0);
      const [itemsPerView, setItemsPerView] = useState(3);
-      const projects = [
-    {
-      title: 'Health Care Application',
-      description: 'Full-stack health care solution with React frontend and Node.js backend',
-      tech: ['React', 'Node.js', 'MongoDB'],
-      image: healthLogo,
-      github: import.meta.env.HEALTHCARE,
-      live: '#'
-    },
-    {
-      title: 'Disaster Management App',
-      description: 'Disaster management platform designed to monitor, predict, and respond to natural and human-made disasters',
-      tech: ['React', 'Firebase', 'Redux','Node.js'],
-      image: disLogo,
-      github: import.meta.env.DRAIS,
-      live: '#'
-    },
-    {
-      title: 'Food Chat Bot',
-      description: 'Intelligent chatbot using natural language processing and machine learning to recive and monitor orders',
-      tech: ['DialogFlow','Python', 'TensorFlow', 'Flask', 'NLP'],
-      image: foodLogo,
-      github: import.meta.env.FOOD,
-      live: '#'
-    },
-    {
-      title: 'Decentralized Ticketing application',
-      description: 'Exclusive web 3.0 based ticketing platform',
-      tech: ['Solidity','Avalanche testnet', 'React'],
-      image: ticketLogo,
-      github: import.meta.env.Ticket,
-      live: '#'
-    },
-    {
-      title: 'Real Time Chat App',
-      description: 'Peer to peer chatting application using websocket technology',
-      tech: ['Websocket','SpringBoot','Thymeleaf'],
-      image: chatLogo,
-      github: import.meta.env.CHAT,
-      live: '#'
-    }
-  ];
-
-
 
   //carousel effect
   useEffect(() => {
@@ -148,15 +100,27 @@ const Projects = () => {
                         ))}
                       </div>
                       <div className="flex space-x-4 pt-4">
-                        <a href={project.github} className="flex items-center space-x-2 text-gray-400 hover:text-yellow-400 transition-colors">
-                          <Github className="w-5 h-5" />
-                          <span>Code</span>
-                        </a>
-                        <a href={project.live} className="flex items-center space-x-2 text-gray-400 hover:text-yellow-400 transition-colors">
-                          <ExternalLink className="w-5 h-5" />
-                          <span>Live Demo</span>
-                        </a>
-                      </div>
+  <a
+    href={project.github}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center space-x-2 text-gray-400 hover:text-yellow-400 transition-colors"
+  >
+    <Github className="w-5 h-5" />
+    <span>Code</span>
+  </a>
+
+  {project.live != '#'? <a
+    href={project.live}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center space-x-2 text-gray-400 hover:text-yellow-400 transition-colors"
+  >
+    <ExternalLink className="w-5 h-5" />
+    <span>Live Demo</span>
+  </a> : <></>}
+</div>
+
                     </div>
                   </div>
                 </div>
