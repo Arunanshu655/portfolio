@@ -124,6 +124,10 @@ const Contact = () => {
                   <Code className="w-6 h-6" />
                   <span className="text-xs mt-1">GFG</span>
                 </a>
+                <a href="https://codeforces.com/profile/codeAru" target="_blank" className="flex flex-col items-center bg-gray-800 hover:bg-yellow-400 hover:text-black p-3 rounded-lg transition-colors">
+                  <Code className="w-6 h-6" />
+                  <span className="text-xs mt-1">Codeforce</span>
+                </a>
               </div>
             </div>
             <div className="bg-black/50 backdrop-blur-sm p-8 rounded-xl border border-gray-700">
