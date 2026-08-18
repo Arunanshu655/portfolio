@@ -25,15 +25,15 @@ const Projects = () => {
   }, []);
 
   // Auto-advance carousel
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prevIndex) => 
-        prevIndex >= projects.length - itemsPerView ? 0 : prevIndex + 1
-      );
-    }, 4000);
+  // useEffect(() => {
+  //   const interval = setInterval(() => {
+  //     setCurrentIndex((prevIndex) => 
+  //       prevIndex >= projects.length - itemsPerView ? 0 : prevIndex + 1
+  //     );
+  //   }, 4000);
 
-    return () => clearInterval(interval);
-  }, [projects.length, itemsPerView]);
+  //   return () => clearInterval(interval);
+  // }, [projects.length, itemsPerView]);
 
   const nextSlide = () => {
     setCurrentIndex((prevIndex) => 
