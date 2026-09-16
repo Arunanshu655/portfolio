@@ -1,12 +1,43 @@
-# React + Vite
+# Arunanshu Dey
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I’m a Full Stack Developer and tech enthusiast who enjoys building practical and impactful digital experiences. This portfolio is a small reflection of who I am — my work, my skills, my interests, and the kind of projects I enjoy creating.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I’m passionate about web development, problem solving, and learning new technologies. I like turning ideas into clean, functional, and user-friendly applications, and I’m always exploring ways to improve my craft.
 
-## Expanding the ESLint configuration
+## What this repo contains
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- my personal portfolio and professional overview
+- skills in web development and software engineering
+- featured projects and work samples
+- hobbies and interests beyond coding
+- contact details and ways to connect
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+- EmailJS
+- Lucide React
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Contact
+
+You can reach out through the contact section of the site or via the social links configured in the app.
+
+This is more than just a portfolio — it’s my digital identity, built to showcase my journey, skills, and passion for technology.
